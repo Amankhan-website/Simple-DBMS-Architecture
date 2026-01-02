@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DBMS Diagram</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #eef2ff, #f8fafc);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .diagram {
+        background: white;
+        padding: 30px 40px;
+        border-radius: 14px;
+        box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+        text-align: center;
+        width: 520px;
+    }
+
+    .title {
+        font-size: 26px;
+        font-weight: bold;
+        margin-bottom: 30px;
+        color: #1e293b;
+    }
+
+    .box {
+        padding: 15px 20px;
+        border-radius: 12px;
+        font-size: 18px;
+        font-weight: 600;
+        margin: 16px auto;
+        width: 280px;
+        cursor: pointer;
+        transition: all 0.35s ease;
+    }
+
+    .user {
+        background: #e0f2fe;
+        border: 2px solid #0284c7;
+    }
+
+    .dbms {
+        background: #dcfce7;
+        border: 2px solid #16a34a;
+    }
+
+    .database {
+        background: #fef3c7;
+        border: 2px solid #d97706;
+    }
+
+    /* 🔥 Hover Effects */
+    .box:hover {
+        transform: scale(1.07);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .user:hover {
+        background: #bae6fd;
+    }
+
+    .dbms:hover {
+        background: #bbf7d0;
+    }
+
+    .database:hover {
+        background: #fde68a;
+    }
+
+    .arrow {
+        font-size: 28px;
+        color: #475569;
+        transition: transform 0.3s ease;
+    }
+
+    .diagram:hover .arrow {
+        transform: translateY(4px);
+    }
+
+    .caption {
+        margin-top: 26px;
+        font-size: 15px;
+        color: #475569;
+    }
+</style>
+</head>
+<body>
+
+<div class="diagram">
+    <div class="title">DBMS Architecture</div>
+
+    <div class="box user">User / Application</div>
+    <div class="arrow">⬇</div>
+
+    <div class="box dbms">DBMS<br>(Manages Data)</div>
+    <div class="arrow">⬇</div>
+
+    <div class="box database">Database<br>(Stored Data)</div>
+
+    <div class="caption">
+        DBMS acts as a bridge between User and Database
+    </div>
+</div>
+
+</body>
+</html>
